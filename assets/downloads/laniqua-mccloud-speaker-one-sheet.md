@@ -47,6 +47,6 @@ LaNiqua McCloud helps schools, organizations, and families turn autism advocacy 
 ## Booking
 
 Website: http://hummingbirdedsentials.com  
-Booking calendar: https://calendly.com/hummingbirdedsentials  
+Booking calendar: https://calendar.app.google/bzS2SPhtyn5XVM4M8  
 Location: Las Vegas, Nevada
 
