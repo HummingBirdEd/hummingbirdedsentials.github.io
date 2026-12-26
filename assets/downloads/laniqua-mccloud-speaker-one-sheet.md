@@ -25,11 +25,11 @@ LaNiqua McCloud helps schools, organizations, and families turn autism advocacy 
 
 ## Current Booking Options
 
-- Parent workshop: $750
-- Professional development half-day: $1,500
-- Full-day training with travel: $3,500
-- Keynote: $750+, depending on the type of booking
-- Direct consulting package: $2,000/month for 3 months
+- Parent workshop: price upon request
+- Professional development half-day: price upon request
+- Full-day training: price upon request
+- Keynote: price upon request
+- Direct consulting package (3 months): price upon request
 - Workbook or mini-course: $29
 
 ## Recognition & Proof
