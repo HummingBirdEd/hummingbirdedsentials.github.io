@@ -5,7 +5,7 @@ Educational Specialist | Speaker | Master Trainer | Autism Family Advocacy Strat
 Founder & CEO, HummingBird Edsentials  
 Las Vegas, Nevada | Available across Nevada and for virtual programs
 
-LaNiqua McCloud helps schools, organizations, and families turn autism advocacy into practical leadership, resilience, and inclusive support systems. As an Educational Specialist, Master Trainer, Master Facilitator, and Instructional Designer (all certified by the Association for Talent Development), a certified Autism Fundamentals Specialist (certificate earned through the University of Nevada, Las Vegas), and author of *Birth of an Advocate: Living Above the Spectrum*, LaNiqua brings together lived experience, evidence-based learning design, leadership development, and parent advocacy consulting.
+LaNiqua McCloud helps schools, organizations, and families turn autism advocacy into practical leadership, resilience, and inclusive support systems. As an Educational Specialist, Master Trainer, Master Facilitator, and Instructional Designer (all certified by the Association for Talent Development), a certified Autism Fundamentals Specialist (certificate earned through the University of Nevada, Las Vegas), and author of *Birth of an Advocate: Living Above the Spectrum*, LaNiqua brings together lived experience, evidence-based learning design, leadership development, and parent advocacy coaching.
 
 ## Signature Speaking Topics
 
@@ -20,7 +20,7 @@ LaNiqua McCloud helps schools, organizations, and families turn autism advocacy 
 - Keynote speaking
 - Professional development training
 - Parent workshops
-- Consulting and implementation support
+- Coaching and implementation support
 - Book and workbook event bundles
 
 ## Current Booking Options
@@ -29,7 +29,7 @@ LaNiqua McCloud helps schools, organizations, and families turn autism advocacy 
 - Professional development half-day: price upon request
 - Full-day training: price upon request
 - Keynote: price upon request
-- Direct consulting package (3 months): price upon request
+- Direct coaching package (3 months): price upon request
 - Workbook or mini-course: $29
 
 ## Recognition & Proof
